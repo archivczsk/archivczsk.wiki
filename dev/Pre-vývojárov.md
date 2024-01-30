@@ -1,0 +1,5 @@
+- [[Doplnky]]
+- [[Mergovanie zmien]]
+- [[Ako vydať novú verziu doplnkov]]
+- [[Lokalizácia doplnkov]]
+- [[Konfigurácia doplnkov]]
