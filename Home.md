@@ -6,6 +6,7 @@
 - [[Rodičovská kontrola]]
 - [[Profily doplnkov]]
 - [[Informácie z ČSFD]]
+- [[Manažér doplnkov]]
 
 ### Informácie pre vývojárov
 Informácie o doplnkoch a stručné informácie ako vyrobiť doplnok dostupné v sekcii [[Pre vývojárov]]

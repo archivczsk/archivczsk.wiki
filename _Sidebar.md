@@ -8,5 +8,6 @@
 - [[Rodičovská kontrola]]
 - [[Profily doplnkov]]
 - [[Informácie z ČSFD]]
+- [[Manažér doplnkov]]
 
 **[[Pre vývojárov]]**
