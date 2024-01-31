@@ -7,5 +7,6 @@
 - [[Zoznam zmien]]
 - [[Rodičovská kontrola]]
 - [[Profily doplnkov]]
+- [[Informácie z ČSFD]]
 
 **[[Pre vývojárov]]**
