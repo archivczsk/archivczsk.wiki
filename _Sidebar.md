@@ -9,5 +9,6 @@
 - [[Profily doplnkov]]
 - [[Informácie z ČSFD]]
 - [[Manažér doplnkov]]
+- [[Zmena poradia doplnkov]]
 
 **[[Pre vývojárov]]**
