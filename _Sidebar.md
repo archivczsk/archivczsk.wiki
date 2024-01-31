@@ -12,5 +12,6 @@
 - [[Zmena poradia doplnkov]]
 - [[Vyhľadávanie priamo z EPG]]
 - [[Vlastné kategórie doplnkov]]
+- [[Záložky]]
 
 **[[Pre vývojárov]]**
