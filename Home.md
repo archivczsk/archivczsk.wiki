@@ -9,6 +9,7 @@
 - [[Manažér doplnkov]]
 - [[Zmena poradia doplnkov]]
 - [[Vyhľadávanie priamo z EPG]]
+- [[Vlastné kategórie doplnkov]]
 
 ### Informácie pre vývojárov
 Informácie o doplnkoch a stručné informácie ako vyrobiť doplnok dostupné v sekcii [[Pre vývojárov]]
