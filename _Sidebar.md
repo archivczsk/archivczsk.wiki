@@ -10,5 +10,6 @@
 - [[Informácie z ČSFD]]
 - [[Manažér doplnkov]]
 - [[Zmena poradia doplnkov]]
+- [[Vyhľadávanie priamo z EPG]]
 
 **[[Pre vývojárov]]**
