@@ -7,5 +7,9 @@ opkg install enigma2-plugin-systemplugins-serviceapp exteplayer3
 ```
 
 ### Vylepšený exteplayer3
-**Pre pokročilých používateľov:** Prehrávač exteplayer3 dostupný v čase vydania tejto verzie vo feedoch distribúcii má problém s ukončovaním čo spomaľuje prepínanie a taktiež nie vo všetkých distribúciách podporuje formát MPEG-DASH. Kto má tieto problémy, tak môže vyskúšať upravenú verziu ktorá tieto problémy rieši. Je dostupná len pre prijímače s podporou 4k založené na ARM procesoroch.
-Samotný IPK balík nájdete [na tomto odkaze](https://github.com/archivczsk/archivczsk/raw/main/build/ipk/exteplayer3_68+gitr131+57de2a4-r0_armv7ahf-neon.ipk). Stiahnite ho a nainštalujte do svojho prijímača.
+**Pre pokročilých používateľov:** Pre prehrávanie obsahu vo formáte MPEG-DASH a obsahu chráneného DRM ochranou je potrebný upravený prehrávač exteplayer3. Rovnako pre sťahovanie obsahu v týchto formátoch je potrebný upravený program ffmpeg. Balíky pre exteplayer3 a ffmpeg sú robené tak, aby fungovali na väčšine distribúcii vrátane veľmi starých ako napr. VTi alebo OpenPLi 6.0.
+Balíky si stiahnite a nainštalujte do svojho prijímača. Nahradia vám pôvodné verzie nainštalované z feedu vašej distribúcie.
+
+Odkazy na IPK balíky pre prijímače založené na ARM procesore (všetky s podporou 4k): [exteplayer3](https://github.com/archivczsk/archivczsk/raw/main/build/ipk/exteplayer3_168_armv7ahf.ipk) a [ffmpeg](https://github.com/archivczsk/archivczsk/raw/main/build/ipk/ffmpeg_168_armv7ahf.ipk)
+
+Odkazy na IPK balíky pre prijímače založené na MIPS procesore: [exteplayer3](https://github.com/archivczsk/archivczsk/raw/main/build/ipk/exteplayer3_168_mips32el.ipk) a [ffmpeg](https://github.com/archivczsk/archivczsk/raw/main/build/ipk/ffmpeg_168_mips32el.ipk)
