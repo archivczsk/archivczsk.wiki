@@ -7,9 +7,8 @@ opkg install enigma2-plugin-systemplugins-serviceapp exteplayer3
 ```
 
 ### Vylepšený exteplayer3
-**Pre pokročilých používateľov:** Pre prehrávanie obsahu vo formáte MPEG-DASH a obsahu chráneného DRM ochranou je potrebný upravený prehrávač exteplayer3. Rovnako pre sťahovanie obsahu v týchto formátoch je potrebný upravený program ffmpeg. Balíky pre exteplayer3 a ffmpeg sú robené tak, aby fungovali na väčšine distribúcii vrátane veľmi starých ako napr. VTi alebo OpenPLi 6.0.
-Balíky si stiahnite a nainštalujte do svojho prijímača. Nahradia vám pôvodné verzie nainštalované z feedu vašej distribúcie.
+Pre prehrávanie obsahu vo formáte MPEG-DASH a obsahu chráneného DRM ochranou je potrebný upravený prehrávač exteplayer3. Rovnako pre sťahovanie obsahu v týchto formátoch je potrebný upravený program ffmpeg.
+ArchivCZSK automaticky kontroluje, či je vo vašom prijímači nainštalovaná najnovšia dostupná verzia prehrávača exteplayer3 a ak nie, tak vám vám automaticky ponúkne jej inštaláciu. Balíky pre exteplayer3 a ffmpeg sú robené tak, aby fungovali na väčšine distribúcii vrátane veľmi starých ako napr. VTi alebo OpenPLi 6.0.
 
-Odkazy na IPK balíky pre prijímače založené na ARM procesore (všetky s podporou 4k): [exteplayer3](https://github.com/skyjet18/exteplayer3/raw/master/ipk/exteplayer3_177_armv7ahf.ipk) a [ffmpeg](https://github.com/skyjet18/exteplayer3/raw/master/ipk/ffmpeg_177_armv7ahf.ipk)
-
-Odkazy na IPK balíky pre prijímače založené na MIPS procesore: [exteplayer3](https://github.com/skyjet18/exteplayer3/raw/master/ipk/exteplayer3_177_mips32el.ipk) a [ffmpeg](https://github.com/skyjet18/exteplayer3/raw/master/ipk/ffmpeg_177_mips32el.ipk)
+**Pre pokročilých používateľov:**
+Ak chcete previesť inštaláciu manuálne, tak najnovšie inštalačné balíky nájdete na po kliknutí na [TENTO ODKAZ](https://github.com/skyjet18/exteplayer3/tree/master/ipk)
