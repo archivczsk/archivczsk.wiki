@@ -2,7 +2,7 @@ Existujú dve vývojové vetvy z ktorých prebieha aktualizácia doplnkov u už�
 - **main** - stabilná vetva (používaná u väčšiny používateľov)
 - **testing** - testovacia vetva (používateľ si ju musí ručne zvoliť v nastaveniach pluginu)
 
-Hlavný predpoklad pre vydanie novej verzie je to, že v príslušnej vetve je nová **otestovaná** verzia doplnku, ktorá ma v súbore `addon.xml` aktualizovanú verziu, správne napísané závislosti a aktualizovaný changelog. Potom je možné vydať novú verziu von. Postup vydávania je pre obidve vetvy rovnaký. Najprv je potrebné sa prepnúť do vetvy, ktorú chceme vydať pomocu:
+Hlavný predpoklad pre vydanie novej verzie je to, že v príslušnej vetve je nová **otestovaná** verzia doplnku, ktorá ma v súbore `addon.xml` aktualizovanú verziu, správne napísané závislosti a aktualizovaný changelog. Potom je možné vydať novú verziu von. Postup vydávania je pre obidve vetvy rovnaký. Najprv je potrebné sa prepnúť do vetvy, ktorú chceme vydať pomocou:
 >git checkout main
 
 alebo
@@ -21,7 +21,7 @@ Celý manažment okolo vydávania nových verzií rieši skript `make_release.py
 - aktualizuje súbor addons.xml
 - vytvorí commit do gitu s príslušnými zmenami
 
-Zmeny ktoré nastali je vhodné skotrolovať v histórii gitu. Následne je možné vydať nové verzie pushnutím zmen na github:
+Zmeny ktoré nastali je vhodné skotrolovať v histórii gitu. Následne je možné vydať nové verzie pushnutím zmien na github:
 >git push
 
-Po vydaní novej verzie v jedenj vetve (napr. `testing`) je potrebné spraviť merge aj do duhej vetvy (v tomto prípade `main`) pomocou postupu uvedenom v [[Mergovanie zmien]].
+Po vydaní novej verzie v jednej vetve (napr. `testing`) je potrebné spraviť merge aj do druhej vetvy (v tomto prípade `main`) pomocou postupu uvedenom v [[Mergovanie zmien]].

@@ -1,4 +1,4 @@
-ArchivCZSK má integrovaný jednoduchý prehliadač informácii z ČSFD. Stačí prejsť na ľubovoľnú položku v zozname, pre ktorú sa chcete dozvedieť viac informáciii.
+ArchivCZSK má integrovaný jednoduchý prehliadač informácii z ČSFD. Stačí prejsť na ľubovoľnú položku v zozname, pre ktorú sa chcete dozvedieť viac informácií.
 [[images/csfd1.jpg|Výber položky]]
 A stlačiť na diaľkovom ovládači tlačidlo **INFO** alebo **EPG** podľa typu prijímača ktorý máte.
 [[images/csfd2.jpg|Detail]]

@@ -49,9 +49,11 @@ V tom prípade bude základná kostra v súbore `addon.py` vyzerať nasledovne:
 from tools_archivczsk.contentprovider.archivczsk_provider import ArchivCZSKContentProvider
 from .provider import XYZContentProvider
 
+# optional - when your addon needs local HTTP server
+from .http_handler import XYZHTTPRequestHandler
+
 def main(addon):
-	cp = XZYContentProvider(addon.settings, data_dir=addon.get_info('data_path'))
-	return ArchivCZSKContentProvider(cp, addon)
+	return ArchivCZSKContentProvider(XZYContentProvider, addon, http_cls=XYZHTTPRequestHandler)
 ```
 a súbor `provider.py` pre našu imaginárnu službu napr. takto:
 ```python
@@ -59,8 +61,8 @@ a súbor `provider.py` pre našu imaginárnu službu napr. takto:
 from tools_archivczsk.contentprovider.provider import CommonContentProvider
 
 class XYZContentProvider(CommonContentProvider):
-	def __init__(self, settings=None, data_dir=None):
-		CommonContentProvider.__init__(self, 'XYZ', settings=settings, data_dir=data_dir)
+	def __init__(self):
+		CommonContentProvider.__init__(self)
 		# vytvorenie predkonfigurovanej session z requests knižnice podľa nastavení v konfigurácii doplnku
 		self.req_session = self.get_requests_session()
 

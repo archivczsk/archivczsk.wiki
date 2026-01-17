@@ -2,4 +2,4 @@ Plugin SubsSupport slúži pre zobrazenie titulkov vo filmoch. ArchivCZSK funguj
 ```
 opkg install enigma2-plugin-extensions-subssupport
 ```
-Ak sa tento plugin vo feede vašej distribúcie nenachdádza, tak prejdite na aktuálnejšiu distribúciu alebo vyhľadajte na internete balík určený pre vašu distribúciu a nainštalujte ho ručne.
+Ak sa tento plugin vo feede vašej distribúcie nenachádza, tak prejdite na aktuálnejšiu distribúciu alebo vyhľadajte na internete balík určený pre vašu distribúciu a nainštalujte ho ručne.
