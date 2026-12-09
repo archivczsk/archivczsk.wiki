@@ -10,4 +10,4 @@ curl -s --insecure https://raw.githubusercontent.com/archivczsk/archivczsk/main/
 ```
 Sledujte výpisy a ak sa vyskytne nejaká chyba, tak sa ju pokúste vyriešiť. Ak po inštalácii neprebehne automatický reštart grafického rozhrania, tak reštartujte prijímač manuálne.
 
-Pre čo najlepšie využitie ArchivCZSK doporučujeme nainštalovať aj pluginy [[ServiceApp]] a [[SubsSupport]]. Tiež môžete nainštalovať aj vylepšený [exteplayer3](ServiceApp#vylepšený-exteplayer3)
+Pre čo najlepšie využitie ArchivCZSK doporučujeme nainštalovať aj pluginy [[ServiceApp]] a [[SubsSupport]].
